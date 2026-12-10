@@ -23,4 +23,18 @@ function poweroff(firstNumb, secondNumb) {
 console.log(poweroff(8, 2));
 
 
+for (let i = 9; i >0 ; i--) {
+
+const line1 = "There is " +  i + "  green bottles hanging on the wall";
+console.log(line1 );
+ i=i-1
+  const line2= "and if one green bottle, should accidentally fall, there will be  " + i ;
+console.log(line2 );
+
+}
+//console.log(--numberofBottles );
+//console.log(line1);
+//console.log(line2);
+
+
 
