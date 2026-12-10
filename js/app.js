@@ -22,3 +22,5 @@ function poweroff(firstNumb, secondNumb) {
 }
 console.log(poweroff(8, 2));
 
+
+
